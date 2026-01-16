@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.effect.Reflection?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="362.0" prefWidth="461.0" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AppController">
+   <children>
+      <StackPane fx:id="pane" onMouseClicked="#rotate" prefHeight="150.0" prefWidth="200.0" style="-fx-background-color: black;">
+         <children>
+            <Rectangle arcHeight="20.0" arcWidth="20.0" fill="#51915c" height="99.0" stroke="BLACK" strokeLineCap="ROUND" strokeType="INSIDE" strokeWidth="0.0" width="200.0">
+               <effect>
+                  <DropShadow height="50.0" radius="24.5" spread="0.51" width="50.0">
+                     <color>
+                        <Color red="0.3831579089164734" green="0.6823859810829163" blue="0.821052610874176" />
+                     </color>
+                  </DropShadow>
+               </effect>
+            </Rectangle>
+            <Label prefHeight="43.0" prefWidth="157.0" text="Hello HTL">
+               <font>
+                  <Font name="Berlin Sans FB" size="36.0" />
+               </font>
+               <effect>
+                  <Reflection fraction="1.0" topOffset="-10.0" topOpacity="0.64" />
+               </effect>
+            </Label>
+         </children>
+      </StackPane>
+   </children>
+</StackPane>

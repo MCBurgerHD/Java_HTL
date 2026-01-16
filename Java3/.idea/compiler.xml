@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="RandomAccessFileII" />
+        <module name="dhondt" />
+        <module name="Serialisierung2" />
+        <module name="PathOfSurvival" />
+        <module name="Serialisierung" />
+        <module name="DeleteLinePipe" />
+        <module name="Dhont" />
+        <module name="Hotel" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="dhondt (1)" target="16" />
+      <module name="dhondt (2)" target="16" />
+      <module name="dhont" target="16" />
+      <module name="GUIDesign" target="16" />
+      <module name="Hotel2" target="16" />
+      <module name="Hotels" target="16" />
+      <module name="RandomAccess" target="16" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

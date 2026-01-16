@@ -1,0 +1,49 @@
+\input{C:/Users/Christoph/OneDrive/Schule/intro.tex}
+\usepackage{listings}
+
+
+%\begin{lstlisting}[language=Java, lineskip={0pt}]
+%\hfill{\underline\qquad /2}
+\begin{document}\noindent
+	\begin{tabular}{r | l}
+		\includegraphics[scale = 0.1]{C:/Users/Christoph/OneDrive/Schule/HTL_IF} &
+		\Huge{D'Hondt}\\
+		\hline
+	\end{tabular}
+	\noindent\\\\
+Das D'Hondt Verfahren wird verwendet, um Wählerstimmen in Abgeordnetenmandate umzurechnen. \\
+Dabei wird ein Mandat jener Partei zugesprochen, welche nach Division durch die aktuelle Mandatzahl der Partei + 1 die meisten Stimmen hat.\footnote{Wir ignorieren den unwahrscheinlichen Fall, dass mehrere Parteien die meisten Stimmen haben. In der Praxis wird dies durch einen Münzwurf entschieden. }
+\[\max\left(\frac{Stimmen_{Partei}}{Mandate_{Partei} + 1}\right) \]
+Das Verfahren endet, wenn alle Mandate bzw. Sitze vergeben wurden. \\\\
+z.B.: 
+\begin{tabular}{c|r}
+	\multicolumn{1}{c|}{\textbf{Partei}} & 
+	\multicolumn{1}{c}{\textbf{Stimmen}} \\
+	\hline
+	A & 416  \\
+	B & 338  \\
+	C & 246  \\
+\end{tabular}, 10 Mandate zu vergeben\\
+\\\\
+\begin{tabular}{c|r|r|r|c}
+	\multicolumn{1}{c|}{\textbf{Mandat}} & 
+	\multicolumn{1}{c|}{\textbf{Stimmen A}} &
+  \multicolumn{1}{c|}{\textbf{Stimmen B}} &
+	\multicolumn{1}{c|}{\textbf{Stimmen C}} &
+	\multicolumn{1}{c}{\textbf{ergeht an}} \\
+	\hline
+	1 & 416/1 = \textbf{416} & 338/1 = 338 & 246/1 = 246 & A \\
+	2 & 416/2 = 208 & 338/1 = \textbf{338} & 246/1 = 246 & B \\
+	3 & 416/2 = 208 & 338/2 = 169 & 246/1 = \textbf{246} & C \\
+	4 & 416/2 = \textbf{208} & 338/2 = 169 & 246/2 = 123 & A \\
+	5 & 416/3 = 138,7 & 338/2 = \textbf{169} & 246/2 = 123 & B \\
+	6 & 416/3 = \textbf{138,7} & 338/3 = 112,7 & 246/2 = 123 & A \\
+	7 & 416/4 = 104 & 338/3 = 112,7 & 246/2 = \textbf{123} & C \\
+	8 & 416/4 = 104 & 338/3 = \textbf{112,7} & 246/3 = 82 & B \\
+	9 & 416/4 = \textbf{104} & 338/4 = 84,5 & 246/3 = 82 & A \\
+  10 & 416/5 = 83,2 & 338/4 = \textbf{84,5} & 246/3 = 82 & B \\
+\end{tabular}
+\\\\
+\noindent
+Programmiere die Klasse \texttt{SeatCalculator} aus, die obiges Verfahren umsetzt. Alle Tests in \texttt{SeatCalculatorTest} sollten passen. 
+\end{document}
